@@ -1,7 +1,4 @@
-"""ACU CSE 101 - Automated Unit Tests for Week 01 Graded Challenge (challenge.py).
 
-Tests simulate interactive user inputs (stdin) and verify calculations via stdout.
-"""
 
 import os
 import subprocess
