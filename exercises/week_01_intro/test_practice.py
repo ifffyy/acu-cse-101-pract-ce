@@ -1,7 +1,3 @@
-"""ACU CSE 101 - Automated Unit Tests for Week 01 Guided Workshop (practice.py).
-
-Tests verify interactive input handling and concept demonstrations via stdout.
-"""
 
 import os
 import subprocess
